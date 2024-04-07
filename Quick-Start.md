@@ -33,4 +33,4 @@ In your mod onLoad function, instantiate the shop from your prefab. That's all i
 However, if you want to use the inbuilt saving system from USS, you need to call `shopGO.GetComponent<ItemShop>().LoadShop(this);` in PostLoad, and `shopGO.GetComponent<ItemShop>().SaveShop(this)` in OnSave.
 
 ## 7. Custom Actions on Events
-USS offers the ability to execute user-specified actions on specific events, for example when you buy an item, or when the shop restocks. For more information on that, please read (Custom Actions on Events)[https://github.com/Moritz448/USS/wiki/Custom-Actions-on-Events].
+USS offers the ability to execute user-specified actions on specific events, for example when you buy an item, or when the shop restocks. For more information on that, please read [Custom Actions on Events](https://github.com/Moritz448/USS/wiki/Custom-Actions-on-Events).
