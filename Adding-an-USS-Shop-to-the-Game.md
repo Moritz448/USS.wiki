@@ -1,2 +1,2 @@
-Most of the work for adding in the shop is now done, only thing left to be able to actually buy items in-game is instantiating the shop in MSC.
+Most of the work for adding in the shop is now done, only thing left to be able to actually buy items ingame is instantiating the shop in MSC.
 For that, all you need is to load your AssetBundle and instantiate a gameobject from the shop prefab, and USS will take care of everything else, like positioning the shop, hooking into the Store FSMs, and if you want to, even saving and loading. For that, take a closer look at [Using USS Save/Load](https://github.com/Moritz448/USS/wiki/Using-USS-Save-Load).
