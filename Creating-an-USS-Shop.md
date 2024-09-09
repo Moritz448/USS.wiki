@@ -1,4 +1,4 @@
-A shop is the essential part of USS. It consists of an empty gameobject with a collider on it (preferrably a box one), which must not be set to trigger, and an ItemShop component on it.  
+A shop is the essential part of USS. It consists of an empty gameobject with a collider on it (preferrably a box one), which must **not be set to trigger** (if it is, it wont let you buy stuff), and an ItemShop component on it.  
 The component contains the main shop settings:  
 
 * Shop ID, needed for saving and loading, has to be unique
