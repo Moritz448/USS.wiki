@@ -4,7 +4,7 @@ The component contains the main shop settings:
 * Shop ID, needed for saving and loading, has to be unique
 * Item name to be displayed as you look at the shop, the bought item name is just the name of the item prefab
 * Item price
-* Shop position and rotation (relative to the store_inside gameobject), see also [tweaking the shop position ingame](https://github.com/Moritz448/USS/wiki/Positioning-Shops-With-Commands)
+* Shop position and rotation (relative to the store_inside gameobject)
 * Item prefab to be spawned when you buy items from the shop - drag your previously created prefab here
 * Spawn in bag (true/false) - decides whether the item spawns in a bag (recommended for small items) or on the floor in front of the counter (for bigger items)
 
