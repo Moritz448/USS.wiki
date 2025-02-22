@@ -10,8 +10,6 @@ The component contains the main shop settings:
 
 ![USS Shop Setup](https://github.com/Moritz448/USS/raw/master/Github_Images/shop.png)
 
-To find out the transform values for shop position and rotation, you begin with setting it to 0, 0, 0, and then after you have done everything else and got the shop in game, reposition it using USS commands and Developer Toolset. For that, please visit [Positioning Shops With Commands](https://github.com/Moritz448/USS/wiki/Positioning-Shops-With-Commands).  
-
 Now as you set up the shop component, you still need to fill the shop with items to later be displayed in the shelf.  
 For that, you need to add gameobjects with only mesh and texture (and transform ofc) to the shop gameobject. Arrange them to your liking, but remember to keep them inside of the box collider boundaries. Also, don't forget to variate the rotation a bit to make them look better. The finished hierarchy structure should look like this:  
 
