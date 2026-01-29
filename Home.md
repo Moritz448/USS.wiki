@@ -1,5 +1,5 @@
 **USS:**
-**An easy to use, flexible and universal shopping system for My Summer Car modding.**
+**An easy to use, flexible and universal shopping system for My Summer/Winter Car modding.**
 
 ***
 
