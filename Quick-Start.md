@@ -6,7 +6,7 @@ For using USS you need a basic modding setup including an Unity project for crea
 ## 2. Setting Up Your Item
 Prepare your item prefab as you need it. Add an USSItem component to it, where you can tweak a bool that controls spoiling, and a float which sets the spoiling multiplicator. This multiplicator applies the same to the item being uncooled, cooled and frozen (with FridgeAPI).  
 
-![Item setup](https://github.com/Moritz448/USS/blob/master/Github_Images/item.png)
+![Item setup](https://github.com/Moritz448/USS/blob/master/Images/item.png)
 
 ## 3. Setting Up Your Shop
 An USS shop consists of an empty gameobject with a (box) collider (not a trigger) with an itemshop script.  
@@ -18,12 +18,12 @@ In the script you have to set up the following fields:
 * Item prefab to be spawned when you buy items from the shop
 * Spawn in bag (true/false) - decides whether the item spawns in a bag (recommended for small items) or on the floor in front of the counter (for bigger items)  
 
-![Shop setup](https://github.com/Moritz448/USS/blob/master/Github_Images/shop.png)
+![Shop setup](https://github.com/Moritz448/USS/blob/master/Images/shop.png)
 
 ## 4. Filling Your Shop With Items
 Those items are only needed to display on the shop shelf, therefore they only need a mesh and a texture. Parent the items to your shop. The name of the items doesn't matter at all, they will be hidden (as you buy items) in the hierarchy order. Below you can see an example hierarchy for a shop. When you stack up items, remeber to adjust the hierarchy accordingly so the top items get taken first - otherwise the remaining items would be in the air. 
 
-![Unity hierarchy](https://github.com/Moritz448/USS/blob/master/Github_Images/shop_hierarchy.png)  
+![Unity hierarchy](https://github.com/Moritz448/USS/blob/master/Images/shop_hierarchy.png)  
 
 ## 5. Building Your AssetBundle
 Add the shop prefab to your AssetBundle. The item prefab gets added automatically when it is linked to the shop.
