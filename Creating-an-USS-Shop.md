@@ -8,12 +8,12 @@ The component contains the main shop settings:
 * Item prefab to be spawned when you buy items from the shop - drag your previously created prefab here
 * Spawn in bag (true/false) - decides whether the item spawns in a bag (recommended for small items) or on the floor in front of the counter (for bigger items)
 
-![USS Shop Setup](https://github.com/Moritz448/USS/raw/master/Github_Images/shop.png)
+![USS Shop Setup](https://github.com/Moritz448/USS/raw/master/Images/shop.png)
 
 Now as you set up the shop component, you still need to fill the shop with items to later be displayed in the shelf.  
 For that, you need to add gameobjects with only mesh and texture (and transform ofc) to the shop gameobject. Arrange them to your liking, but remember to keep them inside of the box collider boundaries. Also, don't forget to variate the rotation a bit to make them look better. The finished hierarchy structure should look like this:  
 
-![Shop Hierarchy](https://github.com/Moritz448/USS/raw/master/Github_Images/shop_hierarchy.png)
+![Shop Hierarchy](https://github.com/Moritz448/USS/raw/master/Images/shop_hierarchy.png)
 
 The names of the gameobjects don't matter, they will get removed from the top down. Due to that, it's important that if you stack items in the shelf, you need to ensure they're ordered correctly in the hierarchy - otherwise you might get floating items in your shop shelf.
 
