@@ -28,12 +28,12 @@ The flea market has 4 different shelf sizes you can choose from. See the followi
 By choosing ItemSize in your shop prefab, you decide where the items will spawn. Please note that shops with size set to `Small` can also spawn in `Medium` shelfs.
 
 Box collider sizes for the different shelves are as following:
-* Small: X0.7 Y0.25 Z0.3
-* Medium: X0.7 Y0.357 Z0.3
-* Large: X0.7 Y0.5 Z0.3
-* Full Shelf: X0.7 Y1.324 Z0.58
+* Small: `X0.7 Y0.25 Z0.3`
+* Medium: `X0.7 Y0.357 Z0.3`
+* Large: `X0.7 Y0.5 Z0.3`
+* Full Shelf: `X0.7 Y1.324 Z0.58`
 
-I strongly recommend you sticking to those sizes as they match the shelves exactly.
+I strongly recommend you sticking to those sizes as they match the shelves exactly. For reference, you can get the exported shelf and cubes of the shelf sizes [here](https://github.com/Moritz448/USS/blob/master/shelves.fbx)
 
 ### Item availability
 Since the flea market sells used items brought there by individuals (like the player can do), not every item is available (in the same amount) regularly. Therefore the FleamarketShop has a setting to choose the chance of an item to spawn. It attempts to spawn new items every Saturday at 00:00, deleting the current stock and rerolling.
