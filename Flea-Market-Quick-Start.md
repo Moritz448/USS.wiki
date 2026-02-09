@@ -12,9 +12,11 @@ In the component you have to set up the following fields:
 * Shop ID, needed for saving and loading, has to be unique
 * Item name to be displayed as you look at the shop, the bought item name is just the name of the item prefab
 * Item prefab to be spawned when you buy items from the shop
-* Item size
-* Availability chance 
-
+* Item size (see below for more info)
+* Availability chance (see below for more info)
+* Chained chance (see below for more info)
+* Price settings (see below for more info)
+* Maximum resale price for which the item will sell when the player attempts to resell it in the flea market (vanilla items have this too)
 
 ![Shop setup](https://github.com/Moritz448/USS/blob/master/Images/shop.png)
 
