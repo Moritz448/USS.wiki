@@ -5,7 +5,7 @@
 
 ## [Teimo/PSK Quick Start](https://github.com/Moritz448/USS/wiki/Quick-Start/)
 
-## [Flea Market Quick Start](https://github.com/Moritz448/USS/wiki/Flea-Market)
+## [Flea Market Shops](https://github.com/Moritz448/USS/wiki/Flea-Market)
 
 Use this if you're an experienced modder and/or have used USS before and just need a quick overview.
 
