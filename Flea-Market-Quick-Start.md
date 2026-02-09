@@ -18,19 +18,28 @@ In the component you have to set up the following fields:
 * Price settings (see below for more info)
 * Maximum resale price for which the item will sell when the player attempts to resell it in the flea market (vanilla items have this too)
 
-![Shop setup](https://github.com/Moritz448/USS/blob/master/Images/shop.png)
+![Shop setup](https://github.com/Moritz448/USS/blob/master/Images/fleamarketshop.png)
+
+### Item availability
+Since the flea market sells used items brought there by individuals (like the player can do), not every item is available (in the same amount) regularly. Therefore the FleamarketShop has a setting to choose the chance of an item to spawn. It attempts to spawn new items every Saturday at 00:00, deleting the current stock and rerolling.
+
+The first item (of your max stock, determined by the child count of the shop gameobject) gets spawned with a chance of **P = AvailabilityChance**. For subsequent items, it depends on whether ChainedChance is true or not.
+
+If it is true, the chance of an item to spawn is **P = AvailabilityChance<sup>(previously spawned items) + 1</sup>**. So for example, your AvailabilityChance is 0.2 (20%) and you have 3 children to the shop. Then the first item will spawn with 20% chance (0.2<sup>1</sup>). The second item will spawn with 4% chance (0.2<sup>2</sup>), and the third with 0.8% (2<sup>3</sup>).
+
+If ChainedChance is false, each item will have the same chance to spawn, so the chance for one 
 
 ## 4. Filling Your Shop With Items
 Those items are only needed to display on the shop shelf, therefore they only need a mesh and a texture. Parent the items to your shop. The name of the items doesn't matter at all, they will be hidden (as you buy items) in the hierarchy order. Below you can see an example hierarchy for a shop. When you stack up items, remeber to adjust the hierarchy accordingly so the top items get taken first - otherwise the remaining items would be in the air. 
 
-![Unity hierarchy](https://github.com/Moritz448/USS/blob/master/Images/shop_hierarchy.png)  
+![Unity hierarchy](https://github.com/Moritz448/USS/blob/master/Images/fleamarket_hierarchy.png)  
 
 ## 5. Building Your AssetBundle
 Add the shop prefab to your AssetBundle. The item prefab gets added automatically when it is linked to the shop.
 
 ## 6. Adding Your Shop to the Game
-In your mod onLoad function, instantiate the shop from your prefab. That's all it takes, the shop behaviour will do the remaining stuff including positioning the shop, hooking into the FSM etc.  
-However, if you want to use the inbuilt saving system from USS, you need to call `shopGO.GetComponent<ItemShop>().LoadShop(this);` in PostLoad, and `shopGO.GetComponent<ItemShop>().SaveShop(this)` in OnSave.
+In your mod OnLoad function, instantiate the shop from your prefab. That's all it takes, the shop behaviour will do the remaining stuff including positioning the shop, hooking into the FSM etc.  
+However, if you want to use the inbuilt saving system from USS, you need to call `shopGO.GetComponent<FleamarketShop>().LoadShop(this);` in PostLoad, and `shopGO.GetComponent<FleamarketShop>().SaveShop(this)` in OnSave.
 
 ## 7. Custom Actions on Events
 USS offers the ability to execute user-specified actions on specific events, for example when you buy an item, or when the shop restocks. For more information on that, please read [Custom Actions on Events](https://github.com/Moritz448/USS/wiki/Custom-Actions-on-Events).
