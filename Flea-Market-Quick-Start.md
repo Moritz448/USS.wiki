@@ -27,7 +27,22 @@ The first item (of your max stock, determined by the child count of the shop gam
 
 If it is true, the chance of an item to spawn is **P = AvailabilityChance<sup>(previously spawned items) + 1</sup>**. So for example, your AvailabilityChance is 0.2 (20%) and you have 3 children to the shop. Then the first item will spawn with 20% chance (0.2<sup>1</sup>). The second item will spawn with 4% chance (0.2<sup>2</sup>), and the third with 0.8% (2<sup>3</sup>).
 
-If ChainedChance is false, each item will have the same chance to spawn, so the chance for one 
+If ChainedChance is false, each item will have the same chance to spawn, so the chance for at least one item to spawn is **P = AvailabilityChance * ChildCount**.
+
+
+### Price settings and price dynamics
+Price is determined by base price, scarcity factor and a randomness range. 
+Base price is the minimum price an item will cost (disregarding randomness factor) and is exactly what your item will always cost when you set scarcity 
+factor to 1 and randomness range to 0. 
+
+Scarcity factor is multiplied with the difference of items in stock and theroetical maximum. 
+
+Randomness range just picks a random number in between +RandomnessRange and -RandomnessRange and adds that number to the price to give some variation.
+
+Price is calculated by the following formula:
+
+`ItemPrice = BasePrice + RoundToInt(ScarcityFactor * Max(maxStock - actualStock - 1, 0)) + Round(Random(-RandomnessRange, RandomnessRange))`
+
 
 ## 4. Filling Your Shop With Items
 Those items are only needed to display on the shop shelf, therefore they only need a mesh and a texture. Parent the items to your shop. The name of the items doesn't matter at all, they will be hidden (as you buy items) in the hierarchy order. Below you can see an example hierarchy for a shop. When you stack up items, remeber to adjust the hierarchy accordingly so the top items get taken first - otherwise the remaining items would be in the air. 
